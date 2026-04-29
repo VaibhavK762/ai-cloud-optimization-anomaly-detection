@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# ML / Models
+*.pt
+*.pth
+*.h5
+models/
+checkpoints/
+
+# Data
+data/
+*.csv
+*.parquet
+
+# Logs
+logs/
+*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Infra
+*.tfstate
+.terraform/
+
+# Node (if dashboard later)
+node_modules/
+dist/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
